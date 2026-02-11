@@ -1,0 +1,41 @@
+body {
+  background-color: lightblue;
+  font-family: Arial, Sans-Serif;
+  text-align: center;
+  background-image: coffee-beans;
+}
+
+.menu {
+  background-color: pink;
+  font-weight: bold;
+}
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px 0;
+}
+.eats {
+  font-weight: bold;
+}
+
+.price {
+  font-weight: bold;
+}
+.item-header {
+  border-bottom: 2px solid black;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  color: green;
+}
+.foods {
+  font-weight: bold;
+}
+.drinks {
+  font-weight: bold;
+}
+.menu {
+  animation: fadeIn 1.5s ease-in;
+}
